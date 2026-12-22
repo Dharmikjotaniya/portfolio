@@ -22,8 +22,8 @@ export default function Navbar() {
         <li><a href="#skills" className={navLinkStyle}>Skills</a></li>
         <li><a href="#experience" className={navLinkStyle}>Experience</a></li>
         <li><a href="#projects" className={navLinkStyle}>Projects</a></li>
-        <li><a href="#certificates" className={navLinkStyle}>Certificates</a></li>
         <li><a href="#resume" className={navLinkStyle}>Resume</a></li>
+        <li><a href="#certificates" className={navLinkStyle}>Certificates</a></li>
         <li><a href="#contact" className={navLinkStyle}>Contact</a></li>
       </ul>
 

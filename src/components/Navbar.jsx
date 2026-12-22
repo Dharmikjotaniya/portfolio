@@ -56,8 +56,8 @@ export default function Navbar() {
             <li><a href="#skills" onClick={handleLinkClick} className="block hover:text-blue-400 hover:scale-105 transition py-1">Skills</a></li>
             <li><a href="#experience" onClick={handleLinkClick} className="block hover:text-blue-400 transition py-1">Experience</a></li>
             <li><a href="#projects" onClick={handleLinkClick} className="block hover:text-blue-400 transition py-1">Projects</a></li>
-            <li><a href="#certificates" onClick={handleLinkClick} className="block hover:text-blue-400 transition py-1">Certificates</a></li>
             <li><a href="#resume" onClick={handleLinkClick} className="block hover:text-blue-400 transition py-1">Resume</a></li>
+            <li><a href="#certificates" onClick={handleLinkClick} className="block hover:text-blue-400 transition py-1">Certificates</a></li>
             <li><a href="#contact" onClick={handleLinkClick} className="block hover:text-blue-400 transition py-1">Contact</a></li>
           </ul>
         </div>
